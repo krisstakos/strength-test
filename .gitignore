@@ -1,0 +1,17 @@
+/build/
+/release/out/
+/strength-test
+# only the pictures used in the README
+/pictures/*
+!/pictures/mount.png
+!/pictures/hook.png
+!/pictures/cut.png
+!/pictures/test-compare.png
+!/pictures/gcode-infill.png
+!/pictures/compare-layers.png
+!/pictures/folding-shape.png
+!/pictures/manual-changed.png
+!/pictures/manual-working.png
+# your own setups: they hold paths on your computer
+/setups/
+/settings.txt

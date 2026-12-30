@@ -1,0 +1,6 @@
+[submodule "third_party/amgcl"]
+	path = third_party/amgcl
+	url = https://github.com/ddemidov/amgcl
+[submodule "third_party/vexcl"]
+	path = third_party/vexcl
+	url = https://github.com/ddemidov/vexcl
